@@ -1,0 +1,56 @@
+{
+  "identitas": {
+    "namaKelompok": "Selamat datang di profil dharma giri",
+    "lokasi": "Gunung Kidul, Yogyakarta",
+    "periode": "Juli - Agustus 2026",
+    "deskripsiSingkat": "Membangun potensi desa melalui digitalisasi UMKM dan optimalisasi sumber daya lokal yang berkelanjutan."
+  },
+  "anggota": [
+    {
+      "id": 1,
+      "nama": "Bintang Wishnu",
+      "peran": "Ketua Koordinator",
+      "programStudi": "Informatika",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Ketua",
+      "kutipan": "Teknologi harus menjadi jembatan kemajuan desa."
+    },
+    {
+      "id": 2,
+      "nama": "Jane Doe",
+      "peran": "Sekretaris",
+      "programStudi": "Ilmu Komunikasi",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Sekretaris",
+      "kutipan": "Komunikasi yang baik adalah kunci kolaborasi."
+    }
+  ],
+  "programKerja": [
+    {
+      "id": 1,
+      "judul": "Digitalisasi UMKM",
+      "deskripsi": "Pelatihan dan pendampingan warga desa dalam merancang identitas visual (digital branding) untuk produk lokal agar memiliki daya saing di pasar daring.",
+      "ikon": "Store",
+      "foto_dokumentasi_url": "https://via.placeholder.com/600x400?text=Dokumentasi+UMKM"
+    },
+    {
+      "id": 2,
+      "judul": "Pemetaan Potensi Desa",
+      "deskripsi": "Pengumpulan data dan visualisasi aset desa untuk kebutuhan perencanaan strategis pemerintah lokal.",
+      "ikon": "Map",
+      "foto_dokumentasi_url": "https://via.placeholder.com/600x400?text=Dokumentasi+Pemetaan"
+    }
+  ],
+  "galeri": [
+    {
+      "id": 1,
+      "kegiatan": "Penerjunan Mahasiswa",
+      "url_gambar": "https://via.placeholder.com/800x600?text=Penerjunan",
+      "tanggal": "15 Juli 2026"
+    },
+    {
+      "id": 2,
+      "kegiatan": "Sosialisasi Warga",
+      "url_gambar": "https://via.placeholder.com/800x600?text=Sosialisasi",
+      "tanggal": "18 Juli 2026"
+    }
+  ]
+}
