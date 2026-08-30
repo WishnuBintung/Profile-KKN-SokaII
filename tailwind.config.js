@@ -14,10 +14,10 @@ export default {
         light: "#F9F7F1",     // Putih Tulang
       },
       fontFamily: {
-        // Mengganti font sans bawaan dengan Inter
-        sans: ['Inter', 'sans-serif'],
-        // Menambahkan Playfair Display sebagai font serif
-        serif: ['Playfair Display', 'serif'],
+        // Montserrat akan menjadi font default untuk seluruh teks dan menu
+        sans: ['Montserrat', 'sans-serif'],
+        // Libre Baskerville dikhususkan untuk judul (Heading)
+        serif: ['"Libre Baskerville"', 'serif'],
       },
     },
   },
