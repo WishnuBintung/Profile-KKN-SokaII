@@ -8,19 +8,102 @@
   "anggota": [
     {
       "id": 1,
-      "nama": "Bintang Wishnu",
+      "nama": "Nadila Syafitri",
       "peran": "Ketua Koordinator",
-      "programStudi": "Informatika",
-      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Ketua",
+      "programStudi": "Hukum Islam",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+Nadila",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+Nadila",
       "kutipan": "Teknologi harus menjadi jembatan kemajuan desa."
     },
     {
       "id": 2,
-      "nama": "Jane Doe",
+      "nama": "Diyanah Fadhillah",
       "peran": "Sekretaris",
-      "programStudi": "Ilmu Komunikasi",
-      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Sekretaris",
+      "programStudi": "Pengembangan Masyarakat Islam",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+Diyanah",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+Diyanah",
       "kutipan": "Komunikasi yang baik adalah kunci kolaborasi."
+    },
+    {
+      "id": 3,
+      "nama": "Eullis Sholehah",
+      "peran": "Bendahara",
+      "programStudi": "Pendidikan Matematika",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+3",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+3",
+      "kutipan": "Transparansi adalah fondasi kepercayaan."
+    },
+    {
+      "id": 4,
+      "nama": "Herman Yuswandi",
+      "peran": "Divisi Humas",
+      "programStudi": "Sosiologi",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+4",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+4",
+      "kutipan": "Perencanaan yang matang mencegah kegagalan."
+    },
+    {
+      "id": 5,
+      "nama": "Muhammad Zulfikar",
+      "peran": "Divisi Humas",
+      "programStudi": "Hukum Islam",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+5",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+5",
+      "kutipan": "Mendengar adalah langkah pertama memahami masyarakat."
+    },
+    {
+      "id": 6,
+      "nama": "Abdul Aziz Setiyanto",
+      "peran": "Divisi Acara",
+      "programStudi": "Perbankan Syariah",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+6",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+6",
+      "kutipan": "Keadilan harus bisa dirasakan oleh semua lapisan."
+    },
+    {
+      "id": 7,
+      "nama": "Nur M. Ikshanudin",
+      "peran": "Divisi Acara",
+      "programStudi": "Fiqih",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+7",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+7",
+      "kutipan": "Empati menyatukan perbedaan."
+    },
+    {
+      "id": 8,
+      "nama": "Sheren Arzeti Novenda",
+      "peran": "Divisi Konsumsi",
+      "programStudi": "Sosiologi",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+8",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+8",
+      "kutipan": "Infrastruktur yang baik mendukung kehidupan yang baik."
+    },
+    {
+      "id": 9,
+      "nama": "Anif Astriyani",
+      "peran": "Divisi Konsumsi",
+      "programStudi": "Pendidikan Matematika",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+9",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+9",
+      "kutipan": "Alam memberikan jika kita merawatnya."
+    },
+    {
+      "id": 10,
+      "nama": "Arya Mahendra",
+      "peran": "Divisi Dokumentasi",
+      "programStudi": "Perkebangan Masyarakat Islam",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+10",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+10",
+      "kutipan": "Satu gambar menceritakan ribuan kata."
+    },
+    {
+      "id": 11,
+      "nama": "Johan Bintang",
+      "peran": "Divisi Dokumentasi",
+      "programStudi": "Informatika",
+      "foto_url": "https://via.placeholder.com/400x500?text=Foto+Profil+11",
+      "foto_cutout_url": "https://via.placeholder.com/1920x1080?text=Potongan+Transparan+11",
+      "kutipan": "Kisah yang baik layak untuk diabadikan."
     }
   ],
   "programKerja": [

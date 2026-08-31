@@ -1,20 +1,17 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/layout/Layout';
 import Home from './pages/Home';
-import Anggota from './pages/Anggota';
 
-function App() {
+export default function App() {
   return (
-    <Router>
-      <Layout>
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/anggota" element={<Anggota />} />
-          {/* Rute Program dan Galeri akan kita tambahkan setelah halamannya dibuat */}
-        </Routes>
-      </Layout>
-    </Router>
+    /* 
+      INSTRUKSI ARSITEKTUR: 
+      App.jsx kini murni berfungsi sebagai titik masuk (entry point) tingkat atas.
+      Layout.jsx bertugas membungkus aplikasi (untuk Navbar dan Footer global).
+      Home.jsx merender seluruh tumpukan section.
+      Sistem react-router-dom dihapus untuk mengoptimalkan performa SPA.
+    */
+    <Layout>
+      <Home />
+    </Layout>
   );
 }
-
-export default App;
