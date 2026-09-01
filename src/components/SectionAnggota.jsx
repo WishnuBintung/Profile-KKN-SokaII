@@ -23,7 +23,7 @@ export default function SectionAnggota() {
   return (
     <section 
       id="anggota" 
-      className="relative w-full min-h-screen bg-[#EAE3C9] pt-32 pb-24 lg:pt-40 flex flex-col items-center justify-center overflow-hidden"
+      className="relative w-full min-h-screen lg:h-screen bg-[#EAE3C9] pt-24 lg:pt-24 pb-12 flex flex-col items-center lg:justify-start justify-center overflow-hidden scroll-mt-10"
     >
       <div className="relative z-10 max-w-7xl w-full mx-auto px-6 md:px-12 flex flex-col items-center">
         
@@ -32,12 +32,12 @@ export default function SectionAnggota() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, amount: 0.3 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="font-serif text-[36px] md:text-5xl font-bold text-primary mb-12 lg:mb-20 tracking-tight text-center"
+          className="font-serif text-[36px] md:text-5xl font-bold text-primary mb-6 lg:mb-8 tracking-tight text-center"
         >
           Anggota Kelompok
         </motion.h2>
 
-        <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
           
           {/* KOLOM KIRI (KOLOM VISUAL - 7 Grid Desktop) */}
           <motion.div 
@@ -45,9 +45,9 @@ export default function SectionAnggota() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: false, amount: 0.3 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="lg:col-span-6 flex flex-col w-full"
+            className="lg:col-span-7 flex flex-col w-full"
           >
-            <div className="relative w-full aspect-[4/3] lg:aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white/50 bg-gray-900">
+            <div className="relative w-full h-full aspect-[4/3] lg:aspect-video rounded-3xl overflow-hidden shadow-2xl border-4 border-white/50 bg-gray-900">
               
               {/* LAPISAN DASAR (FOTO GRUP UTUH GELAP) */}
               <div className="absolute inset-0 flex items-center justify-center bg-black">
