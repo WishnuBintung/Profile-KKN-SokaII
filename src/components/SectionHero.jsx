@@ -1,5 +1,5 @@
 import siteData from '../data/siteData.json';
-import bgHero from '../assets/bg-hero.JPG';
+import bgHero from '../assets/bg-hero.jpg';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
